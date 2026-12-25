@@ -1,0 +1,17 @@
+choice	what was taken	where	effect
+Which number is the main one	Table A.2, panel D, column 1, automation	paper p. 8 (text) and p. A-21; chosen by the census project, the abstract prints no number	none on the numbers
+Elasticity between capital and labor	the value of the loop, 0.8 for the main table and 1.0 for Table A.4, panels A and C	paper p. A-18 (0.8); clean_industry_data.do lines 16 and 178, where the global "sigma" is not set in the package	0.800 with 0.8; 0.620 with 1.0, as printed in Table A.4
+Labor share in the substitution term	the first year of the industry, 1987	clean_industry_data.do line 169; the paper's formula (p. A-18) has the share with a year index	see out/other_readings.tsv
+Growth of labor productivity relative to capital	0.0146 a year	paper p. A-18; clean_industry_data.do line 12	stated by the authors
+Single precision	each generated variable is rounded to single precision, sums are kept in double, means keep the type of the variable	Stata's rule; clean_industry_data.do lines 125 to 213	see out/other_readings.tsv
+First year of an industry	no change exists, so it adds 0 to the one-year columns	Stata's min and max skip a missing value; clean_industry_data.do lines 190 and 193	one-year columns only, not in any table
+Five-year average at the ends of the period	the average of the changes that exist: two in 1987, three in 1988 and 2016, four in 1989 and 2015	clean_industry_data.do line 187 (rangestat)	needed for the match with the authors' file
+Ten-year average	five years on each side and the year itself, so eleven years	clean_industry_data.do line 204; the paper says 10-year	Table A.4, panels B and C only
+Weight of the price of capital	the larger of capital income and 0; one row has negative capital income (securities, 2008) and is left out of the mean	clean_industry_data.do line 133	needed for the match with the authors' file
+College and high school workers	half of "some college" on each side	paper p. 6, footnote 5; analysis_87_17.do lines 190 and 194	stated by the authors
+Years of the outcome	1990 Census to the 2012 to 2016 survey, named 2014 in the files	names of the shipped files; clean_census_data.do lines 21 to 27	as shipped
+Industries left out	mining, oil and gas, petroleum and coal products, agriculture	analysis_87_17.do lines 289 to 292	0.500 when kept
+A fifth industry left out	pipelines: the 2014 file has no row for it, so the outcome is missing	clean_data/industry_sbtc_2014.dta	gives the paper's 44
+Regression weights	average share of the industry in the US wage bill, 1987 to 2016	paper p. 7; clean_industry_data.do line 212	0.706 without weights
+Standard errors	robust, with the factor n/(n-k) (HC1)	Stata's option r; analysis_87_17.do line 328	needed for 0.152
+Weights in Table A.4	the ones of the 0.8 file	analysis_87_17.do lines 12 and 260	the same in both files

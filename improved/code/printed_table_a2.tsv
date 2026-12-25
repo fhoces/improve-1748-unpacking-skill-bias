@@ -1,0 +1,115 @@
+panel	column	term	statistic	target
+D	1	automation	b	0.800
+D	3	automation	b	0.764
+D	4	automation	b	1.053
+D	5	automation	b	1.061
+D	6	automation	b	0.353
+D	7	automation	b	0.947
+D	1	automation	se	0.152
+D	3	automation	se	0.159
+D	4	automation	se	0.288
+D	5	automation	se	0.247
+D	6	automation	se	0.209
+D	7	automation	se	0.186
+D	2	reinstatement	b	0.707
+D	3	reinstatement	b	0.483
+D	4	reinstatement	b	0.299
+D	5	reinstatement	b	0.299
+D	6	reinstatement	b	0.850
+D	7	reinstatement	b	0.390
+D	2	reinstatement	se	0.348
+D	3	reinstatement	se	0.340
+D	4	reinstatement	se	0.401
+D	5	reinstatement	se	0.506
+D	6	reinstatement	se	0.391
+D	7	reinstatement	se	0.384
+D	1		n	44
+D	2		n	44
+D	3		n	44
+D	4		n	44
+D	5		n	44
+D	6		n	44
+D	7		n	44
+D	1		r2	0.31
+D	2		r2	0.06
+D	3		r2	0.34
+D	4		r2	0.34
+D	5		r2	0.40
+D	6		r2	0.16
+D	7		r2	0.37
+E	1	automation	b	0.558
+E	3	automation	b	0.520
+E	4	automation	b	0.754
+E	5	automation	b	0.778
+E	6	automation	b	0.185
+E	7	automation	b	0.697
+E	1	automation	se	0.137
+E	3	automation	se	0.141
+E	4	automation	se	0.220
+E	5	automation	se	0.227
+E	6	automation	se	0.179
+E	7	automation	se	0.169
+E	2	reinstatement	b	0.658
+E	3	reinstatement	b	0.506
+E	4	reinstatement	b	0.196
+E	5	reinstatement	b	0.404
+E	6	reinstatement	b	0.768
+E	7	reinstatement	b	0.431
+E	2	reinstatement	se	0.310
+E	3	reinstatement	se	0.317
+E	4	reinstatement	se	0.329
+E	5	reinstatement	se	0.431
+E	6	reinstatement	se	0.349
+E	7	reinstatement	se	0.371
+E	1		n	44
+E	2		n	44
+E	3		n	44
+E	4		n	44
+E	5		n	44
+E	6		n	44
+E	7		n	44
+E	1		r2	0.19
+E	2		r2	0.07
+E	3		r2	0.22
+E	4		r2	0.29
+E	5		r2	0.33
+E	6		r2	0.12
+E	7		r2	0.25
+F	1	automation	b	0.546
+F	3	automation	b	0.514
+F	4	automation	b	0.696
+F	5	automation	b	0.793
+F	6	automation	b	0.257
+F	7	automation	b	0.657
+F	1	automation	se	0.134
+F	3	automation	se	0.135
+F	4	automation	se	0.195
+F	5	automation	se	0.214
+F	6	automation	se	0.154
+F	7	automation	se	0.166
+F	2	reinstatement	b	0.582
+F	3	reinstatement	b	0.431
+F	4	reinstatement	b	0.100
+F	5	reinstatement	b	0.345
+F	6	reinstatement	b	0.540
+F	7	reinstatement	b	0.450
+F	2	reinstatement	se	0.326
+F	3	reinstatement	se	0.325
+F	4	reinstatement	se	0.335
+F	5	reinstatement	se	0.409
+F	6	reinstatement	se	0.323
+F	7	reinstatement	se	0.376
+F	1		n	44
+F	2		n	44
+F	3		n	44
+F	4		n	44
+F	5		n	44
+F	6		n	44
+F	7		n	44
+F	1		r2	0.19
+F	2		r2	0.05
+F	3		r2	0.22
+F	4		r2	0.29
+F	5		r2	0.34
+F	6		r2	0.11
+F	7		r2	0.24

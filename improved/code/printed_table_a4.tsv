@@ -1,0 +1,85 @@
+panel	column	term	statistic	target
+A	1	automation	b	0.620
+A	3	automation	b	0.535
+A	4	automation	b	0.412
+A	6	automation	b	0.335
+A	1	automation	se	0.138
+A	3	automation	se	0.154
+A	4	automation	se	0.120
+A	6	automation	se	0.136
+A	2	reinstatement	b	0.931
+A	3	reinstatement	b	0.606
+A	5	reinstatement	b	0.755
+A	6	reinstatement	b	0.551
+A	2	reinstatement	se	0.333
+A	3	reinstatement	se	0.350
+A	5	reinstatement	se	0.301
+A	6	reinstatement	se	0.329
+A	1		n	44
+A	2		n	44
+A	3		n	44
+A	4		n	44
+A	5		n	44
+A	6		n	44
+A	1		r2	0.23
+A	2		r2	0.12
+A	3		r2	0.27
+A	4		r2	0.12
+A	5		r2	0.10
+A	6		r2	0.17
+B	1	automation	b	0.773
+B	3	automation	b	0.928
+B	4	automation	b	0.500
+B	6	automation	b	0.645
+B	1	automation	se	0.153
+B	3	automation	se	0.210
+B	4	automation	se	0.131
+B	6	automation	se	0.188
+B	2	reinstatement	b	0.122
+B	3	reinstatement	b	0.873
+B	5	reinstatement	b	0.296
+B	6	reinstatement	b	0.818
+B	2	reinstatement	se	0.516
+B	3	reinstatement	se	0.522
+B	5	reinstatement	se	0.424
+B	6	reinstatement	se	0.466
+B	1		n	44
+B	2		n	44
+B	3		n	44
+B	4		n	44
+B	5		n	44
+B	6		n	44
+B	1		r2	0.22
+B	2		r2	0.00
+B	3		r2	0.27
+B	4		r2	0.11
+B	5		r2	0.01
+B	6		r2	0.17
+C	1	automation	b	0.630
+C	3	automation	b	0.807
+C	4	automation	b	0.385
+C	6	automation	b	0.537
+C	1	automation	se	0.149
+C	3	automation	se	0.195
+C	4	automation	se	0.130
+C	6	automation	se	0.169
+C	2	reinstatement	b	0.593
+C	3	reinstatement	b	1.195
+C	5	reinstatement	b	0.627
+C	6	reinstatement	b	1.028
+C	2	reinstatement	se	0.557
+C	3	reinstatement	se	0.563
+C	5	reinstatement	se	0.486
+C	6	reinstatement	se	0.512
+C	1		n	44
+C	2		n	44
+C	3		n	44
+C	4		n	44
+C	5		n	44
+C	6		n	44
+C	1		r2	0.16
+C	2		r2	0.03
+C	3		r2	0.27
+C	4		r2	0.07
+C	5		r2	0.04
+C	6		r2	0.17

@@ -1,0 +1,229 @@
+automation_file	panel	column	term	statistic	target	ours	value	same
+authors	D	1		n	44	44	44.0000000	True
+authors	D	1		r2	0.31	0.31	0.3099723	True
+authors	D	1	automation	b	0.800	0.800	0.7999956	True
+authors	D	1	automation	se	0.152	0.152	0.1518391	True
+authors	D	2		n	44	44	44.0000000	True
+authors	D	2		r2	0.06	0.06	0.0615757	True
+authors	D	2	reinstatement	b	0.707	0.707	0.7067833	True
+authors	D	2	reinstatement	se	0.348	0.348	0.3477722	True
+authors	D	3		n	44	44	44.0000000	True
+authors	D	3		r2	0.34	0.34	0.3380885	True
+authors	D	3	automation	b	0.764	0.764	0.7639805	True
+authors	D	3	automation	se	0.159	0.159	0.1591550	True
+authors	D	3	reinstatement	b	0.483	0.483	0.4829016	True
+authors	D	3	reinstatement	se	0.340	0.340	0.3401495	True
+authors	D	4		n	44	44	44.0000000	True
+authors	D	4		r2	0.34	0.34	0.3419125	True
+authors	D	4	automation	b	1.053	1.053	1.0532625	True
+authors	D	4	automation	se	0.288	0.288	0.2876462	True
+authors	D	4	reinstatement	b	0.299	0.299	0.2990800	True
+authors	D	4	reinstatement	se	0.401	0.401	0.4012013	True
+authors	D	5		n	44	44	44.0000000	True
+authors	D	5		r2	0.40	0.40	0.4049312	True
+authors	D	5	automation	b	1.061	1.061	1.0611750	True
+authors	D	5	automation	se	0.247	0.247	0.2474594	True
+authors	D	5	reinstatement	b	0.299	0.299	0.2986984	True
+authors	D	5	reinstatement	se	0.506	0.506	0.5061232	True
+authors	D	6		n	44	44	44.0000000	True
+authors	D	6		r2	0.16	0.16	0.1560865	True
+authors	D	6	automation	b	0.353	0.353	0.3525905	True
+authors	D	6	automation	se	0.209	0.209	0.2090798	True
+authors	D	6	reinstatement	b	0.850	0.850	0.8498692	True
+authors	D	6	reinstatement	se	0.391	0.391	0.3905344	True
+authors	D	7		n	44	44	44.0000000	True
+authors	D	7		r2	0.37	0.37	0.3725767	True
+authors	D	7	automation	b	0.947	0.947	0.9473953	True
+authors	D	7	automation	se	0.186	0.186	0.1859302	True
+authors	D	7	reinstatement	b	0.390	0.390	0.3900665	True
+authors	D	7	reinstatement	se	0.384	0.384	0.3844033	True
+authors	E	1		n	44	44	44.0000000	True
+authors	E	1		r2	0.19	0.19	0.1852489	True
+authors	E	1	automation	b	0.558	0.558	0.5577411	True
+authors	E	1	automation	se	0.137	0.137	0.1365376	True
+authors	E	2		n	44	44	44.0000000	True
+authors	E	2		r2	0.07	0.07	0.0656413	True
+authors	E	2	reinstatement	b	0.658	0.658	0.6581106	True
+authors	E	2	reinstatement	se	0.310	0.310	0.3104008	True
+authors	E	3		n	44	44	44.0000000	True
+authors	E	3		r2	0.22	0.22	0.2231631	True
+authors	E	3	automation	b	0.520	0.520	0.5200243	True
+authors	E	3	automation	se	0.141	0.141	0.1406942	True
+authors	E	3	reinstatement	b	0.506	0.506	0.5057194	True
+authors	E	3	reinstatement	se	0.317	0.317	0.3170073	True
+authors	E	4		n	44	44	44.0000000	True
+authors	E	4		r2	0.29	0.29	0.2915852	True
+authors	E	4	automation	b	0.754	0.754	0.7535799	True
+authors	E	4	automation	se	0.220	0.220	0.2202757	True
+authors	E	4	reinstatement	b	0.196	0.196	0.1963314	True
+authors	E	4	reinstatement	se	0.329	0.329	0.3285171	True
+authors	E	5		n	44	44	44.0000000	True
+authors	E	5		r2	0.33	0.33	0.3275379	True
+authors	E	5	automation	b	0.778	0.778	0.7783405	True
+authors	E	5	automation	se	0.227	0.227	0.2271160	True
+authors	E	5	reinstatement	b	0.404	0.404	0.4043763	True
+authors	E	5	reinstatement	se	0.431	0.431	0.4310079	True
+authors	E	6		n	44	44	44.0000000	True
+authors	E	6		r2	0.12	0.12	0.1158682	True
+authors	E	6	automation	b	0.185	0.185	0.1846291	True
+authors	E	6	automation	se	0.179	0.179	0.1786390	True
+authors	E	6	reinstatement	b	0.768	0.768	0.7679096	True
+authors	E	6	reinstatement	se	0.349	0.349	0.3493941	True
+authors	E	7		n	44	44	44.0000000	True
+authors	E	7		r2	0.25	0.25	0.2518212	True
+authors	E	7	automation	b	0.697	0.697	0.6969831	True
+authors	E	7	automation	se	0.169	0.169	0.1685607	True
+authors	E	7	reinstatement	b	0.431	0.431	0.4310207	True
+authors	E	7	reinstatement	se	0.371	0.371	0.3706264	True
+authors	F	1		n	44	44	44.0000000	True
+authors	F	1		r2	0.19	0.19	0.1873151	True
+authors	F	1	automation	b	0.546	0.546	0.5457349	True
+authors	F	1	automation	se	0.134	0.134	0.1337320	True
+authors	F	2		n	44	44	44.0000000	True
+authors	F	2		r2	0.05	0.05	0.0541905	True
+authors	F	2	reinstatement	b	0.582	0.582	0.5818522	True
+authors	F	2	reinstatement	se	0.326	0.326	0.3256734	True
+authors	F	3		n	44	44	44.0000000	True
+authors	F	3		r2	0.22	0.22	0.2164470	True
+authors	F	3	automation	b	0.514	0.514	0.5135643	True
+authors	F	3	automation	se	0.135	0.135	0.1353024	True
+authors	F	3	reinstatement	b	0.431	0.431	0.4313540	True
+authors	F	3	reinstatement	se	0.325	0.325	0.3246064	True
+authors	F	4		n	44	44	44.0000000	True
+authors	F	4		r2	0.29	0.29	0.2852189	True
+authors	F	4	automation	b	0.696	0.696	0.6955644	True
+authors	F	4	automation	se	0.195	0.195	0.1949938	True
+authors	F	4	reinstatement	b	0.100	0.100	0.1002988	True
+authors	F	4	reinstatement	se	0.335	0.335	0.3345855	True
+authors	F	5		n	44	44	44.0000000	True
+authors	F	5		r2	0.34	0.34	0.3430669	True
+authors	F	5	automation	b	0.793	0.793	0.7934840	True
+authors	F	5	automation	se	0.214	0.214	0.2139742	True
+authors	F	5	reinstatement	b	0.345	0.345	0.3446332	True
+authors	F	5	reinstatement	se	0.409	0.409	0.4092736	True
+authors	F	6		n	44	44	44.0000000	True
+authors	F	6		r2	0.11	0.11	0.1087107	True
+authors	F	6	automation	b	0.257	0.257	0.2574316	True
+authors	F	6	automation	se	0.154	0.154	0.1539737	True
+authors	F	6	reinstatement	b	0.540	0.540	0.5399578	True
+authors	F	6	reinstatement	se	0.323	0.323	0.3227297	True
+authors	F	7		n	44	44	44.0000000	True
+authors	F	7		r2	0.24	0.24	0.2369060	True
+authors	F	7	automation	b	0.657	0.657	0.6569720	True
+authors	F	7	automation	se	0.166	0.166	0.1664567	True
+authors	F	7	reinstatement	b	0.450	0.450	0.4496498	True
+authors	F	7	reinstatement	se	0.376	0.376	0.3764430	True
+ours	D	1		n	44	44	44.0000000	True
+ours	D	1		r2	0.31	0.31	0.3099723	True
+ours	D	1	automation	b	0.800	0.800	0.7999956	True
+ours	D	1	automation	se	0.152	0.152	0.1518391	True
+ours	D	2		n	44	44	44.0000000	True
+ours	D	2		r2	0.06	0.06	0.0615757	True
+ours	D	2	reinstatement	b	0.707	0.707	0.7067833	True
+ours	D	2	reinstatement	se	0.348	0.348	0.3477722	True
+ours	D	3		n	44	44	44.0000000	True
+ours	D	3		r2	0.34	0.34	0.3380885	True
+ours	D	3	automation	b	0.764	0.764	0.7639805	True
+ours	D	3	automation	se	0.159	0.159	0.1591550	True
+ours	D	3	reinstatement	b	0.483	0.483	0.4829016	True
+ours	D	3	reinstatement	se	0.340	0.340	0.3401495	True
+ours	D	4		n	44	44	44.0000000	True
+ours	D	4		r2	0.34	0.34	0.3419125	True
+ours	D	4	automation	b	1.053	1.053	1.0532625	True
+ours	D	4	automation	se	0.288	0.288	0.2876462	True
+ours	D	4	reinstatement	b	0.299	0.299	0.2990800	True
+ours	D	4	reinstatement	se	0.401	0.401	0.4012013	True
+ours	D	5		n	44	44	44.0000000	True
+ours	D	5		r2	0.40	0.40	0.4049312	True
+ours	D	5	automation	b	1.061	1.061	1.0611750	True
+ours	D	5	automation	se	0.247	0.247	0.2474594	True
+ours	D	5	reinstatement	b	0.299	0.299	0.2986984	True
+ours	D	5	reinstatement	se	0.506	0.506	0.5061232	True
+ours	D	6		n	44	44	44.0000000	True
+ours	D	6		r2	0.16	0.16	0.1560865	True
+ours	D	6	automation	b	0.353	0.353	0.3525905	True
+ours	D	6	automation	se	0.209	0.209	0.2090798	True
+ours	D	6	reinstatement	b	0.850	0.850	0.8498692	True
+ours	D	6	reinstatement	se	0.391	0.391	0.3905344	True
+ours	D	7		n	44	44	44.0000000	True
+ours	D	7		r2	0.37	0.37	0.3725767	True
+ours	D	7	automation	b	0.947	0.947	0.9473953	True
+ours	D	7	automation	se	0.186	0.186	0.1859302	True
+ours	D	7	reinstatement	b	0.390	0.390	0.3900665	True
+ours	D	7	reinstatement	se	0.384	0.384	0.3844033	True
+ours	E	1		n	44	44	44.0000000	True
+ours	E	1		r2	0.19	0.19	0.1852489	True
+ours	E	1	automation	b	0.558	0.558	0.5577411	True
+ours	E	1	automation	se	0.137	0.137	0.1365376	True
+ours	E	2		n	44	44	44.0000000	True
+ours	E	2		r2	0.07	0.07	0.0656413	True
+ours	E	2	reinstatement	b	0.658	0.658	0.6581106	True
+ours	E	2	reinstatement	se	0.310	0.310	0.3104008	True
+ours	E	3		n	44	44	44.0000000	True
+ours	E	3		r2	0.22	0.22	0.2231631	True
+ours	E	3	automation	b	0.520	0.520	0.5200243	True
+ours	E	3	automation	se	0.141	0.141	0.1406942	True
+ours	E	3	reinstatement	b	0.506	0.506	0.5057194	True
+ours	E	3	reinstatement	se	0.317	0.317	0.3170073	True
+ours	E	4		n	44	44	44.0000000	True
+ours	E	4		r2	0.29	0.29	0.2915852	True
+ours	E	4	automation	b	0.754	0.754	0.7535799	True
+ours	E	4	automation	se	0.220	0.220	0.2202757	True
+ours	E	4	reinstatement	b	0.196	0.196	0.1963314	True
+ours	E	4	reinstatement	se	0.329	0.329	0.3285171	True
+ours	E	5		n	44	44	44.0000000	True
+ours	E	5		r2	0.33	0.33	0.3275379	True
+ours	E	5	automation	b	0.778	0.778	0.7783405	True
+ours	E	5	automation	se	0.227	0.227	0.2271160	True
+ours	E	5	reinstatement	b	0.404	0.404	0.4043763	True
+ours	E	5	reinstatement	se	0.431	0.431	0.4310079	True
+ours	E	6		n	44	44	44.0000000	True
+ours	E	6		r2	0.12	0.12	0.1158682	True
+ours	E	6	automation	b	0.185	0.185	0.1846291	True
+ours	E	6	automation	se	0.179	0.179	0.1786390	True
+ours	E	6	reinstatement	b	0.768	0.768	0.7679096	True
+ours	E	6	reinstatement	se	0.349	0.349	0.3493941	True
+ours	E	7		n	44	44	44.0000000	True
+ours	E	7		r2	0.25	0.25	0.2518212	True
+ours	E	7	automation	b	0.697	0.697	0.6969831	True
+ours	E	7	automation	se	0.169	0.169	0.1685607	True
+ours	E	7	reinstatement	b	0.431	0.431	0.4310207	True
+ours	E	7	reinstatement	se	0.371	0.371	0.3706264	True
+ours	F	1		n	44	44	44.0000000	True
+ours	F	1		r2	0.19	0.19	0.1873151	True
+ours	F	1	automation	b	0.546	0.546	0.5457349	True
+ours	F	1	automation	se	0.134	0.134	0.1337320	True
+ours	F	2		n	44	44	44.0000000	True
+ours	F	2		r2	0.05	0.05	0.0541905	True
+ours	F	2	reinstatement	b	0.582	0.582	0.5818522	True
+ours	F	2	reinstatement	se	0.326	0.326	0.3256734	True
+ours	F	3		n	44	44	44.0000000	True
+ours	F	3		r2	0.22	0.22	0.2164470	True
+ours	F	3	automation	b	0.514	0.514	0.5135643	True
+ours	F	3	automation	se	0.135	0.135	0.1353024	True
+ours	F	3	reinstatement	b	0.431	0.431	0.4313540	True
+ours	F	3	reinstatement	se	0.325	0.325	0.3246064	True
+ours	F	4		n	44	44	44.0000000	True
+ours	F	4		r2	0.29	0.29	0.2852189	True
+ours	F	4	automation	b	0.696	0.696	0.6955644	True
+ours	F	4	automation	se	0.195	0.195	0.1949938	True
+ours	F	4	reinstatement	b	0.100	0.100	0.1002988	True
+ours	F	4	reinstatement	se	0.335	0.335	0.3345855	True
+ours	F	5		n	44	44	44.0000000	True
+ours	F	5		r2	0.34	0.34	0.3430669	True
+ours	F	5	automation	b	0.793	0.793	0.7934840	True
+ours	F	5	automation	se	0.214	0.214	0.2139742	True
+ours	F	5	reinstatement	b	0.345	0.345	0.3446332	True
+ours	F	5	reinstatement	se	0.409	0.409	0.4092736	True
+ours	F	6		n	44	44	44.0000000	True
+ours	F	6		r2	0.11	0.11	0.1087107	True
+ours	F	6	automation	b	0.257	0.257	0.2574316	True
+ours	F	6	automation	se	0.154	0.154	0.1539737	True
+ours	F	6	reinstatement	b	0.540	0.540	0.5399578	True
+ours	F	6	reinstatement	se	0.323	0.323	0.3227297	True
+ours	F	7		n	44	44	44.0000000	True
+ours	F	7		r2	0.24	0.24	0.2369060	True
+ours	F	7	automation	b	0.657	0.657	0.6569720	True
+ours	F	7	automation	se	0.166	0.166	0.1664567	True
+ours	F	7	reinstatement	b	0.450	0.450	0.4496498	True
+ours	F	7	reinstatement	se	0.376	0.376	0.3764430	True

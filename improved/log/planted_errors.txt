@@ -1,0 +1,16 @@
+PLANTED ERRORS AND CHANGED CELLS (second check, Thu Dec 24 23:33:42 PST 2026)
+Each line is one change in a copy of the code or of the data, then: python3 code/run_all.py <inputs folder>. The unchanged copy gives exit code 0.
+
+weight of the price of capital: absolute value in place of the larger of capital income and 0    exit 1, 8 checks failed; block 1 differs by 4.58e-03
+growth 0.0147 in place of 0.0146                                                                  exit 1, 8 checks failed; block 1 differs by 5.49e-04
+labor share of the last year in place of the first                                                exit 1, 13 checks failed; coefficient 0.857
+agriculture kept                                                                                  exit 1, 20 checks failed; coefficient 0.789, 45 industries
+0.4 in place of 0.5 of some college in the lower group                                            exit 1, 22 checks failed; coefficient 0.811
+standard errors without the factor n/(n-k)                                                        exit 1, 17 checks failed; standard error 0.148
+one value of the raw industry accounts raised by 1 percent                                        exit 1; block 1 differs by 3.51e-03
+one value of the authors' automation file changed by 0.01 percent                                 exit 1; block 1 differs by 2.98e-05
+
+THE DIFFERENCE OF 0 IN BLOCK 1
+Files opened by block 1: raw_data/panel_beaNAICS.dta and xwalks/industry_xwalk_census_bea.dta, nothing else.
+A separate version in R, written before our code was opened, in double precision: coefficient 0.799995 (0.151839); largest difference from the authors' file 4.04e-07.
+The same R version with each step stored in single precision, as Stata does: 0 of 392 cells differ.

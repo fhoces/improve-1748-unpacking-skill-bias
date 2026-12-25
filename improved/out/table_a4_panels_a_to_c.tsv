@@ -1,0 +1,85 @@
+panel	column	term	statistic	target	ours	value	same
+A	1		n	44	44	44.0000000	True
+A	1		r2	0.23	0.23	0.2267576	True
+A	1	automation	b	0.620	0.620	0.6196985	True
+A	1	automation	se	0.138	0.138	0.1377905	True
+A	2		n	44	44	44.0000000	True
+A	2		r2	0.12	0.12	0.1181899	True
+A	2	reinstatement	b	0.931	0.931	0.9307795	True
+A	2	reinstatement	se	0.333	0.333	0.3330891	True
+A	3		n	44	44	44.0000000	True
+A	3		r2	0.27	0.27	0.2725306	True
+A	3	automation	b	0.535	0.535	0.5346033	True
+A	3	automation	se	0.154	0.154	0.1544294	True
+A	3	reinstatement	b	0.606	0.606	0.6056938	True
+A	3	reinstatement	se	0.350	0.350	0.3497261	True
+A	4		n	44	44	44.0000000	True
+A	4		r2	0.12	0.12	0.1233547	True
+A	4	automation	b	0.412	0.412	0.4121981	True
+A	4	automation	se	0.120	0.120	0.1204455	True
+A	5		n	44	44	44.0000000	True
+A	5		r2	0.10	0.10	0.0955587	True
+A	5	reinstatement	b	0.755	0.755	0.7547800	True
+A	5	reinstatement	se	0.301	0.301	0.3012386	True
+A	6		n	44	44	44.0000000	True
+A	6		r2	0.17	0.17	0.1699663	True
+A	6	automation	b	0.335	0.335	0.3347562	True
+A	6	automation	se	0.136	0.136	0.1359417	True
+A	6	reinstatement	b	0.551	0.551	0.5512188	True
+A	6	reinstatement	se	0.329	0.329	0.3290528	True
+B	1		n	44	44	44.0000000	True
+B	1		r2	0.22	0.22	0.2218601	True
+B	1	automation	b	0.773	0.773	0.7734045	True
+B	1	automation	se	0.153	0.153	0.1525954	True
+B	2		n	44	44	44.0000000	True
+B	2		r2	0.00	0.00	0.0012114	True
+B	2	reinstatement	b	0.122	0.122	0.1220959	True
+B	2	reinstatement	se	0.516	0.516	0.5156327	True
+B	3		n	44	44	44.0000000	True
+B	3		r2	0.27	0.27	0.2749318	True
+B	3	automation	b	0.928	0.928	0.9282105	True
+B	3	automation	se	0.210	0.210	0.2098277	True
+B	3	reinstatement	b	0.873	0.873	0.8731943	True
+B	3	reinstatement	se	0.522	0.522	0.5220118	True
+B	4		n	44	44	44.0000000	True
+B	4		r2	0.11	0.11	0.1140358	True
+B	4	automation	b	0.500	0.500	0.5000532	True
+B	4	automation	se	0.131	0.131	0.1310586	True
+B	5		n	44	44	44.0000000	True
+B	5		r2	0.01	0.01	0.0087547	True
+B	5	reinstatement	b	0.296	0.296	0.2960080	True
+B	5	reinstatement	se	0.424	0.424	0.4237741	True
+B	6		n	44	44	44.0000000	True
+B	6		r2	0.17	0.17	0.1713001	True
+B	6	automation	b	0.645	0.645	0.6450731	True
+B	6	automation	se	0.188	0.188	0.1880180	True
+B	6	reinstatement	b	0.818	0.818	0.8179944	True
+B	6	reinstatement	se	0.466	0.466	0.4657811	True
+C	1		n	44	44	44.0000000	True
+C	1		r2	0.16	0.16	0.1620013	True
+C	1	automation	b	0.630	0.630	0.6298731	True
+C	1	automation	se	0.149	0.149	0.1494534	True
+C	2		n	44	44	44.0000000	True
+C	2		r2	0.03	0.03	0.0284836	True
+C	2	reinstatement	b	0.593	0.593	0.5926103	True
+C	2	reinstatement	se	0.557	0.557	0.5571793	True
+C	3		n	44	44	44.0000000	True
+C	3		r2	0.27	0.27	0.2650624	True
+C	3	automation	b	0.807	0.807	0.8071880	True
+C	3	automation	se	0.195	0.195	0.1945616	True
+C	3	reinstatement	b	1.195	1.195	1.1953974	True
+C	3	reinstatement	se	0.563	0.563	0.5631324	True
+C	4		n	44	44	44.0000000	True
+C	4		r2	0.07	0.07	0.0744008	True
+C	4	automation	b	0.385	0.385	0.3849562	True
+C	4	automation	se	0.130	0.130	0.1296448	True
+C	5		n	44	44	44.0000000	True
+C	5		r2	0.04	0.04	0.0391693	True
+C	5	reinstatement	b	0.627	0.627	0.6267200	True
+C	5	reinstatement	se	0.486	0.486	0.4860591	True
+C	6		n	44	44	44.0000000	True
+C	6		r2	0.17	0.17	0.1681273	True
+C	6	automation	b	0.537	0.537	0.5374520	True
+C	6	automation	se	0.169	0.169	0.1689475	True
+C	6	reinstatement	b	1.028	1.028	1.0280753	True
+C	6	reinstatement	se	0.512	0.512	0.5115405	True

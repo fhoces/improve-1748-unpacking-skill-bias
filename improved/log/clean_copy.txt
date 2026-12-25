@@ -1,0 +1,13 @@
+RUN FROM A CLEAN COPY, Thu Dec 24 23:28:36 PST 2026
+identical: block1_differences.tsv
+identical: checks.txt
+identical: choices.tsv
+identical: table_a2_1987_2016.tsv
+identical: table_a4_panels_a_to_c.tsv
+
+MISSING INPUT
+STOP: these files are not in the inputs folder <copy>/inputs:
+  clean_data/industry_sbtc_2014.dta
+
+THE AUTOMATION MEASURES DO NOT READ THE AUTHORS' FILES: block 1 with clean_data removed
+49 groups, largest difference from the file of the authors 0.0

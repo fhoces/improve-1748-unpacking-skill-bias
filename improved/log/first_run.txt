@@ -1,0 +1,39 @@
+BLOCK 1. Automation and new tasks from the industry accounts, against the authors' files
+PASSED  elasticity 0.8: 49 industry groups x 8 columns, largest difference 0.00e+00 (task_negative_1yr, Accommodation); allowed 1e-06
+FAILED  elasticity 1.0: 49 industry groups x 8 columns, largest difference 4.18e-01 (task_negative_1yr, Oil and gas extraction); allowed 1e-06
+
+MAIN NUMBER. Table A.2, panel D, column 1, automation
+PASSED  with the authors' automation file: coefficient 0.7999956 against 0.800 (three decimals)
+PASSED  with the authors' automation file: standard error 0.1518391 against 0.152
+PASSED  with the authors' automation file: R-squared 0.3100 against 0.31, industries 44 against 44
+PASSED  with our automation file: coefficient 0.7999956 against 0.800 (within 4 percent, and 0.80 at two decimals)
+PASSED  with our automation file: standard error 0.1518391 against 0.152
+PASSED  with our automation file: R-squared 0.3100 against 0.31, industries 44 against 44
+
+THE WHOLE TABLE. Coefficients, errors, R-squared and industries at the printed decimals
+PASSED  panel D, automation file: authors, against the stored table files: 38 of 38 the same
+PASSED  panel E, automation file: authors, against the stored table files: 38 of 38 the same
+PASSED  panel F, automation file: authors, against the stored table files: 38 of 38 the same
+PASSED  panel D, automation file: authors, against the printed table: 38 of 38 the same
+PASSED  panel E, automation file: authors, against the printed table: 38 of 38 the same
+PASSED  panel F, automation file: authors, against the printed table: 38 of 38 the same
+PASSED  panel D, automation file: ours, against the stored table files: 38 of 38 the same
+PASSED  panel E, automation file: ours, against the stored table files: 38 of 38 the same
+PASSED  panel F, automation file: ours, against the stored table files: 38 of 38 the same
+PASSED  panel D, automation file: ours, against the printed table: 38 of 38 the same
+PASSED  panel E, automation file: ours, against the printed table: 38 of 38 the same
+PASSED  panel F, automation file: ours, against the printed table: 38 of 38 the same
+
+THE TEXT OF THE PAPER (pages 8 and A-18), with our automation file
+PASSED  10 percent more displacement: 8.00 percent (error 0.0152) against 8 percent (0.015)
+PASSED  average displacement 15.99 percent against 16; average reinstatement 10.33 percent against 10
+        industry groups: 49; 4 left out by the authors' rule; without 2014 Census shares: Transportation pipelines
+
+TESTS THAT MUST FAIL (PASSED here means that the wrong version was caught)
+PASSED  no weights: 0.706, which is not 0.800
+PASSED  no industry group left out (48 with data): 0.500, which is not 0.800
+PASSED  block 1 without the substitution term: largest difference 0.418, over 1e-06
+PASSED  block 1 with three years in place of five: largest difference 0.295, over 1e-06
+
+RESULT: 1 check(s) FAILED
+Thu Dec 24 23:27:11 PST 2026

@@ -1,0 +1,17 @@
+elasticity	column	largest_difference	industry_group
+0.8	task_negative_1yr	0.000e+00	Accommodation
+0.8	task_negative_5yr	0.000e+00	Accommodation
+0.8	task_negative_10yr	0.000e+00	Accommodation
+0.8	task_positive_1yr	0.000e+00	Accommodation
+0.8	task_positive_5yr	0.000e+00	Accommodation
+0.8	task_positive_10yr	0.000e+00	Accommodation
+0.8	task_content_i	0.000e+00	Accommodation
+0.8	indwts	0.000e+00	Accommodation
+1.0	task_negative_1yr	4.175e-01	Oil and gas extraction
+1.0	task_negative_5yr	2.647e-01	Petroleum and coal products
+1.0	task_negative_10yr	2.096e-01	Petroleum and coal products
+1.0	task_positive_1yr	2.993e-01	Oil and gas extraction
+1.0	task_positive_5yr	1.765e-01	Transportation by air
+1.0	task_positive_10yr	6.321e-02	Communications
+1.0	task_content_i	1.673e-01	Petroleum and coal products
+1.0	indwts	0.000e+00	Accommodation

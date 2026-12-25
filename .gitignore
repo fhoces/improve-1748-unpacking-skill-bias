@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.pdf
+*.zip
+*.dta
+*.do
+improved/inputs/*
+!improved/inputs/SOURCES.tsv

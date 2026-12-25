@@ -1,0 +1,40 @@
+FROZEN BEFORE ANY RUN. Study 1748, Unpacking Skill Bias: Automation and New Tasks (NBER Working Paper 26681).
+
+MAIN NUMBER
+Table A.2, panel D, column 1 (paper, page A-21): coefficient of automation 0.800, standard error 0.152, R-squared 0.31, 44 industries, 1987 to 2016.
+
+MATCH RULE, word for word from the plan
+"Match rule, fixed now: 0.800 at three decimals with the shipped file, and within 4 percent and rounding to 0.80 with ours. Test that it can fail: no weights, and all 49 groups."
+STOP, word for word from the plan
+"Block 1 differs from the shipped file by more than single precision explains: report which industry and column, do not adjust."
+Tolerance used for that stop, set here: largest absolute difference in any of the 49 x 8 cells of each file 0.000001 (Stata stores the steps with about 7 digits, a sum has 30 years).
+
+TESTS THAT MUST FAIL
+1. Column 1 without weights: must not round to 0.800.
+2. Column 1 with all industry groups (none left out): must not round to 0.800.
+3. Block 1 without the substitution term: must be over the tolerance.
+4. Block 1 with a window of three years in place of five: must be over the tolerance in the five-year columns.
+
+CHOICES THE CODE LEAVES OPEN, AND WHAT IS TAKEN
+- The elasticity: the code names a global "sigma" that the package does not set; the loop variable (0.8, 1.0) is taken. It is also the value in the paper (0.8, page A-18) and in the file names.
+- Single precision: Stata's "generate" and "egen" keep single precision. Each such step is rounded to single precision here. Sums of "collapse" are double. Means of "collapse" keep the type of the variable.
+- min(missing, 0) and max(missing, 0) are 0 in Stata: the first year of an industry adds 0 to the one-year columns.
+- Mean over a window at the ends of the period: the years present (rangestat).
+- Lag: previous year within the industry (the panel settings are stored in the raw file).
+- Labor share in the substitution term: the first year, as in the code. The paper's formula writes the share with a year index.
+- Weights without a type in "regress" and "collapse" are analytic weights; zero weights are left out. Errors: HC1 (option r).
+
+ALREADY SEEN OF THE RESULT
+The printed Table A.2, the stored table files, and the first three rows of the shipped automation file. No regression was run and no column was built.
+
+EXTRA COMPARISONS (reported, not part of the match rule)
+Columns 2 to 7 of panel D and all of panels E and F, and the file for elasticity 1.0.
+
+CLOCK
+Thu Dec 24 23:26:15 PST 2026
+
+ADDED AFTER THE FIRST RUN (Thu Dec 24 23:27:58 PST 2026). Nothing above was changed.
+First run (log/first_run.txt): the match rule is met with both files. The extra comparison with the file for elasticity 1.0 is not met.
+Reason found: the authors' files for 0.8 and 1.0 hold the same numbers in all cells. Our file for 1.0 is left as it was.
+Added to see which is the one behind the paper: Table A.4, panels A to C, with our files. In the script the 1.0 file is now marked NOT MET
+(an extra comparison, outside the rule) and no longer sets the exit code. No number of ours was changed.

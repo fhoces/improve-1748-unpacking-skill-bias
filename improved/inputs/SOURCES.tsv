@@ -1,0 +1,14 @@
+file	address	sha256
+Acemoglu_Restrepo_SBTC_PP.zip (the package, not copied here)	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	7a4ee1d1fed886f048ee2d295d389052470d9b4f5aed8708988c18b94dbabda1
+w26681.pdf (the paper, not copied here)	https://www.nber.org/papers/w26681	d6b1288835c4ae238badf75b92160c279609c0b4b52ab2bc0f030924c0ead3ba
+clean_data/industry_sbtc_1990.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	a81734b40b8cf44337c01f435a93162595141f5350fdfe9773f9f5128fe94a83
+clean_data/industry_sbtc_2014.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	efbfb28cc11ab3cff86d4435d5856f44dfa6c414b247c9c60c0f9a5ef63252fa
+clean_data/task_content_bea_1987_2017_0.8.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	e91e8e5cf25eb9594271e62ddc02c2d45497b5d97f844e9dd7364bda8b89397e
+clean_data/task_content_bea_1987_2017_1.0.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	1bacf6749996bad863418da08770e673677ef50de9931e3a8316f42c72ed120a
+codes/analysis_87_17.do	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	ea2ece58878141e5d47c7f76a753c0d8e47a1e8c6b7eb054efaffe89b0ad94fa
+codes/clean_industry_data.do	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	8bdbf0f8a98d4e0bde76d62ea4609420ff786467174914d627b31a9b0fbc100d
+raw_data/panel_beaNAICS.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	099250878f459b0c4c38a490663ab7254f2bc18aa95f2f039770d91406cf15d6
+tables/table_main_8717_bea_s08_5yr_heads.tex	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	1f51e4a83dd796ab48f2cb2735f00ec5edc3cd7adaabfd5e9c560011ae4d47de
+tables/table_main_8717_bea_s08_5yr_hours.tex	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	d10f572b58c6772f31d4122bdd090f844ec6af144c78f82dcd567ed1fb5404af
+tables/table_main_8717_bea_s08_5yr_wbill.tex	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	984569f11dcc73dd454785a126b61ce07d20f94c1c608c9ed0fccb2684de72dc
+xwalks/industry_xwalk_census_bea.dta	https://economics.mit.edu/sites/default/files/inline-files/Acemoglu_Restrepo_SBTC_PP.zip	09a13da8b1d578f5ae0c5f7c85a49396f966460db5a17d74f2d4a3ccc6693dbf
