@@ -5,8 +5,8 @@
 | Study | Unpacking Skill Bias: Automation and New Tasks |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2020 |
 | Version used | NBER Working Paper 26681, January 2020, with its appendix, https://www.nber.org/papers/w26681. Published in AEA Papers and Proceedings 110, 356-361, https://doi.org/10.1257/pandp.20201063 |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 6 of 7: the main result runs again with free software from the files the authors published; marks "our translation; industry accounts from the authors' raw file; Census shares as shipped" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 5 of 6: the main result runs again with free software from the files the authors published; marks "our translation; industry accounts from the authors' raw file; Census shares as shipped" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 3.26 dollars at API list prices: 1.79 for the searches, the code and its checks and 1.47 for the second check and this repository |
@@ -50,7 +50,7 @@ Stata itself was not run.
 
 ## 5. What it does not do
 
-- It does not rebuild the outcome from the Census records. The wages, hours and workers by education and industry are used as the authors published them. This is why the score is not 7.
+- It does not rebuild the outcome from the Census records. The wages, hours and workers by education and industry are used as the authors published them. This is why the score is not 6.
 - It does not rebuild the industry accounts from the statistical agencies' own files. No program in the package makes that file.
 - It does not cover 1947 to 1987 (Table A.2, panels A to C, and Table A.3), Table A.4, panels D to F, the figures, or the model and its productivity calculation (Table A.1).
 - It does not show that automation causes the change in demand. The result is an association across 44 industries.
